@@ -1,0 +1,16 @@
+title: Mobile App Development Insights by Appagentix
+description: Clear, practical articles about planning, designing, building and growing Android and iOS apps, written by the Appagentix mobile team.
+author: Appagentix
+url: "https://jimmyjohnagentic.github.io"
+baseurl: "/Mobile-app-development-news-article"
+theme: minima
+permalink: /:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+minima:
+  social_links:
+    - { platform: linkedin, user_url: "https://www.linkedin.com/company/appagentix" }
+    - { platform: x, user_url: "https://x.com/appagentix" }
+    - { platform: facebook, user_url: "https://www.facebook.com/people/Appagentix/61595419559556/" }
